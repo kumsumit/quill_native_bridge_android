@@ -1,0 +1,36 @@
+name: quill_native_bridge_android
+description: "Android implementation of the quill_native_bridge plugin."
+version: 0.0.1+2
+homepage: https://github.com/FlutterQuill/quill-native-bridge/tree/main/quill_native_bridge_android
+repository: https://github.com/FlutterQuill/quill-native-bridge/tree/main/quill_native_bridge_android
+issue_tracker: https://github.com/FlutterQuill/quill-native-bridge/issues?q=is%3Aissue+is%3Aopen+label%3A%22platform-android%22
+documentation: https://github.com/FlutterQuill/quill-native-bridge/tree/main/quill_native_bridge_android
+topics: [clipboard, os-integration, quill-native-bridge, quill, flutter-quill]
+publish_to: none
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+  flutter: '>=3.41.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  quill_native_bridge_platform_interface:
+    git: https://github.com/kumsumit/quill_native_bridge_platform_interface.git
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  pigeon: ^26.3.4
+  mockito: ^5.6.4
+  build_runner: ^2.15.0
+
+flutter:
+  plugin:
+    implements: quill_native_bridge
+    platforms:
+      android:
+        package: dev.flutterquill.quill_native_bridge
+        pluginClass: QuillNativeBridgePlugin
+        dartPluginClass: QuillNativeBridgeAndroid
